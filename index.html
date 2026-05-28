@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5">
+  <meta name="description" content="LinguaWar — Conquer Languages. Defeat Rivals. Competitive multiplayer language learning.">
+  <meta name="theme-color" content="#0a0e1a">
+  <title>LinguaWar 🌍⚔️ — Conquer Languages</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app" class="app">
+    <!-- Landing -->
+    <section id="screen-landing" class="screen screen-active">
+      <div class="hero-bg"></div>
+      <header class="landing-header">
+        <span class="logo-badge">LW</span>
+      </header>
+      <div class="hero-content">
+        <h1 class="hero-title">LINGUAWAR <span class="hero-emoji">🌍⚔️</span></h1>
+        <p class="hero-tagline">Conquer Languages. Defeat Rivals.</p>
+        <p class="hero-sub">Competitive real-time language battles. Learn faster. Win harder.</p>
+        <div class="hero-actions">
+          <button type="button" class="btn btn-primary btn-lg" id="btn-play-now">Play Now</button>
+          <button type="button" class="btn btn-ghost" id="btn-leaderboard-landing">Leaderboard</button>
+          <button type="button" class="btn btn-ghost" id="btn-how-to-play">How To Play</button>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-pill"><span class="stat-num" id="stat-online">—</span><span class="stat-label">Warriors Online</span></div>
+        <div class="stat-pill"><span class="stat-num">5</span><span class="stat-label">Languages</span></div>
+        <div class="stat-pill"><span class="stat-num">4</span><span class="stat-label">Battle Modes</span></div>
+      </div>
+    </section>
+
+    <!-- Onboarding -->
+    <section id="screen-onboarding" class="screen">
+      <div class="screen-inner">
+        <h2 class="screen-title">Enter the Arena</h2>
+        <p class="screen-desc">Choose your war name and primary language.</p>
+        <form id="onboarding-form" class="form-card glass">
+          <label class="field">
+            <span>Warrior Name</span>
+            <input type="text" id="input-username" maxlength="16" placeholder="e.g. PolyglotKing" autocomplete="username" required>
+          </label>
+          <label class="field">
+            <span>Favorite Language</span>
+            <select id="input-language" required>
+              <option value="">Select language…</option>
+              <option value="spanish">🇪🇸 Spanish</option>
+              <option value="japanese">🇯🇵 Japanese</option>
+              <option value="persian">🇮🇷 Persian</option>
+              <option value="hindi">🇮🇳 Hindi</option>
+              <option value="english">🇬🇧 English</option>
+            </select>
+          </label>
+          <button type="submit" class="btn btn-primary btn-block">Join Battle</button>
+        </form>
+        <p id="onboarding-error" class="error-text hidden"></p>
+      </div>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="screen-dashboard" class="screen">
+      <header class="dash-header">
+        <div class="dash-brand">
+          <span class="logo-badge sm">LW</span>
+          <span class="dash-title">LINGUAWAR</span>
+        </div>
+        <button type="button" class="btn-icon" id="btn-menu" aria-label="Menu">☰</button>
+      </header>
+      <nav id="mobile-nav" class="mobile-nav hidden" aria-hidden="true">
+        <button type="button" class="nav-item" data-nav="dashboard">Dashboard</button>
+        <button type="button" class="nav-item" data-nav="leaderboard">Leaderboard</button>
+        <button type="button" class="nav-item" data-nav="howto">How To Play</button>
+        <button type="button" class="nav-item nav-danger" id="btn-signout">Sign Out</button>
+      </nav>
+
+      <div class="dash-scroll">
+        <article class="profile-card glass" id="profile-card">
+          <div class="profile-top">
+            <div class="avatar-ring">
+              <span id="profile-avatar">⚔️</span>
+            </div>
+            <div class="profile-info">
+              <h2 id="profile-username">—</h2>
+              <p id="profile-rank" class="rank-badge">Bronze Linguist 🥉</p>
+            </div>
+          </div>
+          <div class="profile-stats">
+            <div><strong id="profile-xp">0</strong><span>XP</span></div>
+            <div><strong id="profile-wins">0</strong><span>Wins</span></div>
+            <div><strong id="profile-losses">0</strong><span>Losses</span></div>
+            <div><strong id="profile-lang">—</strong><span>Language</span></div>
+          </div>
+          <div class="xp-bar-wrap">
+            <div class="xp-bar" id="xp-bar" style="width:0%"></div>
+          </div>
+        </article>
+
+        <h3 class="section-label">Battle Modes</h3>
+        <div class="mode-grid">
+          <button type="button" class="mode-card" data-mode="vocabulary">
+            <span class="mode-icon">⚔️</span>
+            <span class="mode-name">Vocabulary Duel</span>
+            <span class="mode-desc">1v1 speed MCQ</span>
+          </button>
+          <button type="button" class="mode-card" data-mode="translation">
+            <span class="mode-icon">🧠</span>
+            <span class="mode-name">Translation Race</span>
+            <span class="mode-desc">Type fastest</span>
+          </button>
+          <button type="button" class="mode-card" data-mode="trivia">
+            <span class="mode-icon">🌍</span>
+            <span class="mode-name">Cultural Trivia</span>
+            <span class="mode-desc">Culture knowledge</span>
+          </button>
+          <button type="button" class="mode-card" data-mode="survival">
+            <span class="mode-icon">🔥</span>
+            <span class="mode-name">Survival Mode</span>
+            <span class="mode-desc">Last one standing</span>
+          </button>
+        </div>
+
+        <button type="button" class="btn btn-primary btn-block btn-find-match" id="btn-find-match" disabled>
+          Find Match
+        </button>
+        <p class="hint-text" id="match-hint">Select a battle mode above</p>
+
+        <button type="button" class="btn btn-ghost btn-block" id="btn-leaderboard-dash">View Leaderboard</button>
+      </div>
+    </section>
+
+    <!-- Matchmaking overlay -->
+    <div id="overlay-matchmaking" class="overlay hidden" role="dialog" aria-modal="true">
+      <div class="overlay-card glass">
+        <div class="spinner"></div>
+        <h3>Searching for Rival…</h3>
+        <p id="matchmaking-status">Scanning the arena</p>
+        <button type="button" class="btn btn-ghost" id="btn-cancel-match">Cancel</button>
+      </div>
+    </div>
+
+    <!-- Game -->
+    <section id="screen-game" class="screen">
+      <header class="game-header">
+        <button type="button" class="btn-icon btn-back-game hidden" id="btn-leave-game" aria-label="Leave">←</button>
+        <span class="game-mode-label" id="game-mode-label">Battle</span>
+        <div class="round-pill" id="round-pill">Round 1/5</div>
+      </header>
+
+      <div class="game-opponents">
+        <div class="opponent-card glass you">
+          <span class="opp-label">You</span>
+          <span class="opp-name" id="game-you-name">—</span>
+          <span class="opp-score" id="game-you-score">0</span>
+        </div>
+        <div class="vs-badge">VS</div>
+        <div class="opponent-card glass">
+          <span class="opp-label">Rival</span>
+          <span class="opp-name" id="game-opp-name">—</span>
+          <span class="opp-score" id="game-opp-score">0</span>
+        </div>
+      </div>
+
+      <div class="timer-ring">
+        <svg viewBox="0 0 36 36" class="timer-svg">
+          <path class="timer-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+          <path class="timer-fill" id="timer-fill" stroke-dasharray="100, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+        </svg>
+        <span class="timer-text" id="timer-text">15</span>
+      </div>
+
+      <div class="question-area glass" id="question-area">
+        <p class="question-label" id="question-label">Word</p>
+        <h2 class="question-text" id="question-text">—</h2>
+        <div id="answer-mcq" class="answer-grid"></div>
+        <form id="answer-typing" class="answer-typing hidden">
+          <input type="text" id="typing-input" placeholder="Type your translation…" autocomplete="off" enterkeyhint="send">
+          <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+        <p class="round-feedback hidden" id="round-feedback"></p>
+      </div>
+
+      <div id="survival-status" class="survival-status hidden"></div>
+    </section>
+
+    <!-- Results -->
+    <section id="screen-results" class="screen">
+      <div class="results-card glass">
+        <div class="results-icon" id="results-icon">🏆</div>
+        <h2 id="results-title">Victory!</h2>
+        <p id="results-sub">You conquered your rival.</p>
+        <div class="results-scores">
+          <div><span>You</span><strong id="results-you">0</strong></div>
+          <div><span>Rival</span><strong id="results-opp">0</strong></div>
+        </div>
+        <p class="xp-gain" id="results-xp">+50 XP</p>
+        <button type="button" class="btn btn-primary btn-block" id="btn-results-home">Return to Arena</button>
+        <button type="button" class="btn btn-ghost btn-block" id="btn-results-rematch">Find Another Match</button>
+      </div>
+    </section>
+
+    <!-- Leaderboard -->
+    <section id="screen-leaderboard" class="screen">
+      <header class="sub-header">
+        <button type="button" class="btn-icon" id="btn-lb-back" aria-label="Back">←</button>
+        <h2>Global Leaderboard</h2>
+      </header>
+      <div class="lb-scroll">
+        <ol class="leaderboard-list" id="leaderboard-list"></ol>
+        <p class="empty-state hidden" id="lb-empty">No warriors ranked yet. Be the first!</p>
+      </div>
+    </section>
+
+    <!-- How to play modal -->
+    <div id="modal-howto" class="modal hidden" role="dialog" aria-modal="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-sheet glass">
+        <header class="modal-header">
+          <h2>How To Play</h2>
+          <button type="button" class="btn-icon" data-close-modal aria-label="Close">✕</button>
+        </header>
+        <div class="modal-body scroll-y">
+          <article class="howto-block">
+            <h3>⚔️ Vocabulary Duel</h3>
+            <p>See a word in your language. Tap the correct English meaning fastest. 5 rounds — highest score wins.</p>
+          </article>
+          <article class="howto-block">
+            <h3>🧠 Translation Race</h3>
+            <p>Translate the sentence by typing. Accuracy and speed both matter.</p>
+          </article>
+          <article class="howto-block">
+            <h3>🌍 Cultural Trivia</h3>
+            <p>Answer culture questions. Wrong answers cost points.</p>
+          </article>
+          <article class="howto-block">
+            <h3>🔥 Survival Mode</h3>
+            <p>One wrong answer eliminates you. Last warrior standing wins.</p>
+          </article>
+          <article class="howto-block">
+            <h3>🏅 Ranks</h3>
+            <p>Bronze → Silver → Golden → Master → Language Emperor. Earn XP from wins.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast hidden" role="status"></div>
+
+    <!-- Loading -->
+    <div id="app-loading" class="app-loading" aria-hidden="false">
+      <div class="spinner"></div>
+      <p>Initializing arena…</p>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

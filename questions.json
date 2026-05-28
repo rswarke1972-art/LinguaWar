@@ -1,0 +1,119 @@
+{
+  "vocabulary": {
+    "spanish": [
+      {"word": "amigo", "prompt": "amigo", "options": ["Enemy", "Friend", "City", "Book"], "correct": 1},
+      {"word": "libro", "prompt": "libro", "options": ["Book", "Water", "House", "Dog"], "correct": 0},
+      {"word": "casa", "prompt": "casa", "options": ["Car", "House", "Tree", "Food"], "correct": 1},
+      {"word": "agua", "prompt": "agua", "options": ["Fire", "Water", "Air", "Earth"], "correct": 1},
+      {"word": "perro", "prompt": "perro", "options": ["Cat", "Bird", "Dog", "Fish"], "correct": 2},
+      {"word": "comida", "prompt": "comida", "options": ["Drink", "Food", "Sleep", "Walk"], "correct": 1},
+      {"word": "escuela", "prompt": "escuela", "options": ["Hospital", "School", "Park", "Store"], "correct": 1},
+      {"word": "hermano", "prompt": "hermano", "options": ["Sister", "Brother", "Mother", "Father"], "correct": 1}
+    ],
+    "japanese": [
+      {"word": "ともだち", "prompt": "ともだち", "options": ["Enemy", "Friend", "City", "Book"], "correct": 1},
+      {"word": "ほん", "prompt": "ほん", "options": ["Book", "Pen", "Desk", "Chair"], "correct": 0},
+      {"word": "いえ", "prompt": "いえ", "options": ["House", "Car", "Tree", "River"], "correct": 0},
+      {"word": "みず", "prompt": "みず", "options": ["Fire", "Water", "Wind", "Stone"], "correct": 1},
+      {"word": "いぬ", "prompt": "いぬ", "options": ["Cat", "Dog", "Bird", "Fish"], "correct": 1},
+      {"word": "たべもの", "prompt": "たべもの", "options": ["Food", "Drink", "Clothes", "Music"], "correct": 0},
+      {"word": "がっこう", "prompt": "がっこう", "options": ["School", "Office", "Museum", "Bank"], "correct": 0},
+      {"word": "あか", "prompt": "あか", "options": ["Blue", "Red", "Green", "Yellow"], "correct": 1}
+    ],
+    "persian": [
+      {"word": "دوست", "prompt": "دوست", "options": ["Enemy", "Friend", "City", "Book"], "correct": 1},
+      {"word": "کتاب", "prompt": "کتاب", "options": ["Book", "Pen", "Door", "Window"], "correct": 0},
+      {"word": "خانه", "prompt": "خانه", "options": ["House", "Car", "Tree", "Sky"], "correct": 0},
+      {"word": "آب", "prompt": "آب", "options": ["Fire", "Water", "Air", "Sand"], "correct": 1},
+      {"word": "سگ", "prompt": "سگ", "options": ["Cat", "Dog", "Horse", "Bird"], "correct": 1},
+      {"word": "غذا", "prompt": "غذا", "options": ["Food", "Drink", "Sleep", "Work"], "correct": 0},
+      {"word": "مدرسه", "prompt": "مدرسه", "options": ["Hospital", "School", "Market", "Park"], "correct": 1},
+      {"word": "مادر", "prompt": "مادر", "options": ["Father", "Mother", "Brother", "Sister"], "correct": 1}
+    ],
+    "hindi": [
+      {"word": "दोस्त", "prompt": "दोस्त", "options": ["Enemy", "Friend", "City", "Book"], "correct": 1},
+      {"word": "किताब", "prompt": "किताब", "options": ["Book", "Pen", "Table", "Chair"], "correct": 0},
+      {"word": "घर", "prompt": "घर", "options": ["House", "Car", "Tree", "River"], "correct": 0},
+      {"word": "पानी", "prompt": "पानी", "options": ["Fire", "Water", "Wind", "Stone"], "correct": 1},
+      {"word": "कुत्ता", "prompt": "कुत्ता", "options": ["Cat", "Dog", "Bird", "Fish"], "correct": 1},
+      {"word": "खाना", "prompt": "खाना", "options": ["Food", "Drink", "Clothes", "Music"], "correct": 0},
+      {"word": "स्कूल", "prompt": "स्कूल", "options": ["School", "Office", "Temple", "Shop"], "correct": 0},
+      {"word": "लाल", "prompt": "लाल", "options": ["Blue", "Red", "Green", "White"], "correct": 1}
+    ],
+    "english": [
+      {"word": "friend", "prompt": "friend", "options": ["Enemy", "Friend", "City", "Book"], "correct": 1},
+      {"word": "book", "prompt": "book", "options": ["Book", "Pen", "Door", "Window"], "correct": 0},
+      {"word": "house", "prompt": "house", "options": ["House", "Car", "Tree", "Sky"], "correct": 0},
+      {"word": "water", "prompt": "water", "options": ["Fire", "Water", "Air", "Sand"], "correct": 1},
+      {"word": "dog", "prompt": "dog", "options": ["Cat", "Dog", "Horse", "Bird"], "correct": 1},
+      {"word": "food", "prompt": "food", "options": ["Food", "Drink", "Sleep", "Work"], "correct": 0},
+      {"word": "school", "prompt": "school", "options": ["Hospital", "School", "Market", "Park"], "correct": 1},
+      {"word": "mother", "prompt": "mother", "options": ["Father", "Mother", "Brother", "Sister"], "correct": 1}
+    ]
+  },
+  "translation": {
+    "spanish": [
+      {"prompt": "¿Dónde está la biblioteca?", "answers": ["where is the library", "where's the library", "where is the library?"]},
+      {"prompt": "Me gusta aprender idiomas.", "answers": ["i like learning languages", "i like to learn languages", "i enjoy learning languages"]},
+      {"prompt": "Buenos días, ¿cómo estás?", "answers": ["good morning how are you", "good morning, how are you", "good morning how are you?"]},
+      {"prompt": "Tengo hambre.", "answers": ["i am hungry", "i'm hungry", "im hungry"]},
+      {"prompt": "¿Cuánto cuesta?", "answers": ["how much does it cost", "how much is it", "how much does it cost?"]}
+    ],
+    "japanese": [
+      {"prompt": "おはようございます", "answers": ["good morning", "good morning."]},
+      {"prompt": "ありがとう", "answers": ["thank you", "thanks", "thank you."]},
+      {"prompt": "これは本です", "answers": ["this is a book", "this is book", "this is a book."]},
+      {"prompt": "水をください", "answers": ["water please", "please water", "water, please"]},
+      {"prompt": "駅はどこですか", "answers": ["where is the station", "where is the train station", "where's the station"]}
+    ],
+    "persian": [
+      {"prompt": "سلام، چطوری؟", "answers": ["hello how are you", "hi how are you", "hello, how are you"]},
+      {"prompt": "من کتاب می‌خوانم", "answers": ["i read a book", "i am reading a book", "i read books"]},
+      {"prompt": "آب لطفاً", "answers": ["water please", "water, please", "please water"]},
+      {"prompt": "خانه من بزرگ است", "answers": ["my house is big", "my home is big", "my house is large"]},
+      {"prompt": "دوستت دارم", "answers": ["i love you", "i love you."]}
+    ],
+    "hindi": [
+      {"prompt": "नमस्ते, आप कैसे हैं?", "answers": ["hello how are you", "namaste how are you", "hello, how are you"]},
+      {"prompt": "मुझे हिंदी पसंद है", "answers": ["i like hindi", "i love hindi", "i like hindi language"]},
+      {"prompt": "पानी दीजिए", "answers": ["give me water", "water please", "please give water"]},
+      {"prompt": "यह मेरा घर है", "answers": ["this is my house", "this is my home", "this is my house."]},
+      {"prompt": "धन्यवाद", "answers": ["thank you", "thanks", "thank you."]}
+    ],
+    "english": [
+      {"prompt": "Where is the library?", "answers": ["donde esta la biblioteca", "dónde está la biblioteca", "where is the library in spanish"]},
+      {"prompt": "I love learning languages.", "answers": ["me encanta aprender idiomas", "i love learning languages"]},
+      {"prompt": "Good night.", "answers": ["buenas noches", "good night", "bonne nuit"]},
+      {"prompt": "See you tomorrow.", "answers": ["nos vemos mañana", "see you tomorrow", "a demain"]},
+      {"prompt": "How much does it cost?", "answers": ["cuanto cuesta", "cuánto cuesta", "how much does it cost"]}
+    ]
+  },
+  "trivia": [
+    {"question": "Which country celebrates Nowruz?", "options": ["Japan", "Iran", "Brazil", "Germany"], "correct": 1},
+    {"question": "Sushi originated in which country?", "options": ["China", "Japan", "Korea", "Thailand"], "correct": 1},
+    {"question": "Holi is a festival of colors celebrated mainly in?", "options": ["India", "Mexico", "Egypt", "Canada"], "correct": 0},
+    {"question": "The Day of the Dead (Día de los Muertos) is associated with?", "options": ["Spain", "Mexico", "Italy", "France"], "correct": 1},
+    {"question": "Persian New Year is called?", "options": ["Diwali", "Nowruz", "Hanami", "Carnival"], "correct": 1},
+    {"question": "Which language uses the Devanagari script?", "options": ["Arabic", "Hindi", "Greek", "Cyrillic"], "correct": 1},
+    {"question": "Tea ceremony culture is most famous in?", "options": ["Japan", "Brazil", "Sweden", "Morocco"], "correct": 0},
+    {"question": "The Tower of London is in which country?", "options": ["USA", "England", "Germany", "Australia"], "correct": 1},
+    {"question": "Flamenco dance is traditionally from?", "options": ["Spain", "Portugal", "Italy", "Greece"], "correct": 0},
+    {"question": "Cherry blossom viewing (Hanami) is popular in?", "options": ["Japan", "Iran", "India", "Mexico"], "correct": 0},
+    {"question": "Which country is known for the Taj Mahal?", "options": ["India", "Iran", "Japan", "Spain"], "correct": 0},
+    {"question": "Persian poetry was famously written by?", "options": ["Rumi", "Shakespeare", "Homer", "Cervantes"], "correct": 0}
+  ],
+  "survival": {
+    "mixed": [
+      {"type": "vocab", "lang": "spanish", "prompt": "amigo", "options": ["Enemy", "Friend", "City", "Book"], "correct": 1},
+      {"type": "vocab", "lang": "japanese", "prompt": "ありがとう", "options": ["Hello", "Thank you", "Goodbye", "Sorry"], "correct": 1},
+      {"type": "trivia", "prompt": "Nowruz is celebrated in?", "options": ["Japan", "Iran", "Brazil", "USA"], "correct": 1},
+      {"type": "vocab", "lang": "hindi", "prompt": "पानी", "options": ["Fire", "Water", "Air", "Earth"], "correct": 1},
+      {"type": "vocab", "lang": "persian", "prompt": "دوست", "options": ["Enemy", "Friend", "City", "Book"], "correct": 1},
+      {"type": "trivia", "prompt": "Sushi comes from?", "options": ["China", "Japan", "India", "Mexico"], "correct": 1},
+      {"type": "vocab", "lang": "english", "prompt": "book", "options": ["Book", "Pen", "Door", "Window"], "correct": 0},
+      {"type": "vocab", "lang": "spanish", "prompt": "casa", "options": ["Car", "House", "Tree", "Food"], "correct": 1},
+      {"type": "trivia", "prompt": "Holi is celebrated in?", "options": ["India", "Spain", "Japan", "Iran"], "correct": 0},
+      {"type": "vocab", "lang": "japanese", "prompt": "いぬ", "options": ["Cat", "Dog", "Bird", "Fish"], "correct": 1}
+    ]
+  }
+}
